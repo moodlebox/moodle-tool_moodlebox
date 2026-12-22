@@ -158,3 +158,40 @@ $string['wifissidinvalid'] = 'The name of the Wi-Fi network (SSID) provided is i
 // Deprecated since 2023-06-11.
 $string['showbuttonsinfooter'] = 'Show restart and shutdown buttons in footer';
 $string['showbuttonsinfooter_desc'] = 'If enabled, the restart and shutdown buttons are displayed in the footer of all pages of the site when logged in as an administrator or as a manager.';
+
+
+// Statistics page strings
+$string['reset'] = 'Reset';
+$string['reset_help'] = 'When checked, the local statistics file will be emptied before collecting new statistics. Use this option to discard previously accumulated data and start fresh.';
+$string['statisticsaddedtolocalfile'] = 'Statistics added to local file.';
+$string['statisticscollectedandsent'] = 'Statistics collected and sent';
+$string['statisticscollectednotsent'] = 'Statistics collected yet not sent: {$a}';
+$string['statisticslastcollected'] = 'Date of last collection: {$a}';
+$string['statisticslocalfilenotpresent'] = 'Local file not present: no statistics collected yet';
+$string['statisticslocalfilepresent'] = 'Local file present';
+$string['statisticssettingsheading'] = 'MoodbleBox Statistics';
+$string['statisticsinformation'] = 'Statistics are anonymous data collected on your Moodle Box. They are sent to MoodleBox to help improve the product. The precise data collected is described below. You can always disable this option in the main configuration menu of MoodbleBox.';
+$string['statisticstestok'] = 'Test successful!';
+$string['testcollectingstatistics'] = 'Test collecting statistics';
+$string['testcollectingstatistics_desc'] = 'Test collecting statistics';
+$string['moodle_version_numberdescription'] = 'The current Moodle version number';
+$string['moodlebox_version_numberdescription'] = 'The current MoodleBox image version number';
+$string['currentstatisticsheader'] = 'Information on currently collected statistics';
+$string['previousstatisticsheader'] = 'Information on previously collected statistics';
+$string['prevstatisticsintro'] = 'Here are the last collected statistics:';
+$string['moodlebox_tool_version_numberdescription'] = 'The current MoodleBox tool version number';
+$string['config'] = 'Configuration';
+$string['maxfilesize'] = 'Maximum file size (kB)';
+$string['maxfilesize_help'] = 'The maximum file size (in kilobytes) that can be collected by the moodlebox tool. When the maximal size is reached, the tool will delete old statistics before adding new.';
+$string['saveconfiguration'] = 'Save configuration';
+$string['statisticsresultofsend'] = 'Result of send: {$a}';
+$string['statisticserrorofsend'] = 'Error while sending: {$a}';
+$string['stopcollectingstatistics'] = 'Stop collecting statistics';
+$string['stopcollectingstatistics_desc'] = 'Stop collecting statistics';
+$string['startcollectingstatistics'] = 'Start collecting statistics';
+$string['startcollectingstatistics_desc'] = 'Start collecting statistics';
+$string['statisticscollectiondisabled'] = 'Statistics collection is disabled';
+
+// Scheduled task strings.
+$string['checkinternet_taskname'] = 'Check internet connectivity';
+$string['sendpendingstatistics_taskname'] = 'Send pending statistics';
