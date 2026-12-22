@@ -66,12 +66,12 @@ class moodlebox_statistics_container {
         $this->creationdate = time();
         if ($jsonstring !== null) {
 
-            if (!json_validate($jsonstring)) {
+            $raw = json_decode($jsonstring, true);
+            if (json_last_error() !== JSON_ERROR_NONE) {
                 error_log("[moodblebox_statistics_container::__construct] Invalid JSON string: " . $jsonstring);
                 return;
             }
 
-            $raw = json_decode($jsonstring, true);
             foreach ($raw as $key => $statvalue) {
                 $type = $statvalue['type'];
                 if ($type !== 'string' && $type !== 'number') {

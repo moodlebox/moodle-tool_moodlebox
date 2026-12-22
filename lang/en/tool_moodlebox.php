@@ -194,3 +194,4 @@ $string['statisticscollectiondisabled'] = 'Statistics collection is disabled';
 
 // Scheduled task strings.
 $string['checkinternet_taskname'] = 'Check internet connectivity';
+$string['sendpendingstatistics_taskname'] = 'Send pending statistics';

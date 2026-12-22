@@ -210,4 +210,14 @@ class statistics_lib {
             throw new \moodle_exception('error', 'tool_moodlebox', '', null, $erromsg);
         }
     }
+
+    public static function remove_all_statistics_from_file(): void {
+        self::init();
+        $content = json_decode(file_get_contents(self::$localfilepath), true);
+        if (!isset($content['statistics'])) {
+            throw new \coding_exception('Statistics array not found in local file');
+        }
+        $content['statistics'] = [];
+        file_put_contents(self::$localfilepath, json_encode($content));
+    }
 }

@@ -26,14 +26,21 @@ defined('MOODLE_INTERNAL') || die();
 
 $tasks = [
     [
-        // Run the scripts regularly to check internet connectivity and send statistics.
-        // TODO : IDEA : If recent stats have been sent, no need to check every two minutes. But if statistics accumulate,
-        //        we should check more often. Possible ?
-        // TODO : find correct default value
+       // Once a month, we collect statistics and send them to the server.
         'classname'  => \tool_moodlebox\task\collect_and_send_statistics::class,
         'blocking'   => 0,
-        'minute'     => '*/2',
-        'hour'       => '*',
+        'minute'     => '0',
+        'hour'       => '2',
+        'day'        => '1',
+        'month'      => '*',
+        'dayofweek'  => '*',
+    ],
+    [
+        // Try to send pending statistics once a day, at a random time to spread the load on the server.
+        'classname'  => \tool_moodlebox\task\send_pending_statistics::class,
+        'blocking'   => 0,
+        'minute'     => 'R',
+        'hour'       => 'R',
         'day'        => '*',
         'month'      => '*',
         'dayofweek'  => '*',

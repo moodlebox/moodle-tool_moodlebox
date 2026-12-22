@@ -456,4 +456,18 @@ class utils {
 
         return $surveydata;
     }
+
+    /**
+     * Returns true if the device has an internet connection.
+     * Hypothesis : if the device has a default route on ethernet interface, it has an internet connection.
+     * @return bool true if the server answered, false otherwise.
+     */
+    public static function has_internet_connection(): bool {
+       $ethernetaddresses = self::get_ethernet_addresses();
+       if (empty($ethernetaddresses)) {
+           return false;
+       }
+       return true;
+    }
+
 }
